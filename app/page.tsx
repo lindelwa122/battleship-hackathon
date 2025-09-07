@@ -8,11 +8,6 @@ import React, { useRef, useEffect, useState } from 'react';
 import { useBackgroundMusic } from './customHooks/useBackgroundMusic';
 import StartGame from './startGame';
 
-import { sdk } from '@farcaster/miniapp-sdk'
- 
-// After your app is fully loaded and ready to display
-await sdk.actions.ready();
-
 import { useWindowSize } from 'react-use';
 import Confetti from 'react-confetti';
 
